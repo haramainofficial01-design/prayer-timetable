@@ -1,0 +1,11 @@
+{
+  "serviceDate": "2026-12-06",
+  "prayers": [
+    {"key":"fajr","adhan":"7:54 AM","iqamah":"8:04 AM"},
+    {"key":"sunrise","adhan":"9:24 AM"},
+    {"key":"dhuhr","adhan":"1:27 PM","iqamah":"1:45 PM"},
+    {"key":"asr","adhan":"3:13 PM","iqamah":"3:45 PM"},
+    {"key":"maghrib","adhan":"5:30 PM","iqamah":"5:40 PM"},
+    {"key":"isha","adhan":"7:00 PM","iqamah":"7:30 PM"}
+  ]
+}
